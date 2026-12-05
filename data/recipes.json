@@ -1522,7 +1522,7 @@
     "category": "Cenas proteicas rápidas",
     "video": "assets/videos/09_tortilla_batata.mp4",
     "thumb": "assets/thumbs/09_tortilla_batata.svg",
-    "confidence": "Media: el rótulo confirma 1 batata cocida; se ven 2 huevos y trozos de queso azul. También aparecen sal, pimentón de la Vera y pimienta recién molida. No se indican cantidades para el queso ni los condimentos, ni tiempo o temperatura de cocción.",
+    "confidence": "Media: el rótulo confirma 1 batata cocida; se ven 2 huevos y trozos de queso azul. También aparecen sal, pimentón de la Vera y pimienta recién molida. No se indican cantidades para el queso ni los condimentos ni tiempo o temperatura para cuajar la tortilla. El paso de cocción (30–45 min para una batata entera y hasta que esté tierna) es una orientación añadida, no una indicación del vídeo.",
     "ingredients": [
       {
         "id": "ing-01",
@@ -1551,8 +1551,12 @@
     ],
     "steps": [
       {
+        "id": "paso-cocer",
+        "text": "Como preparación añadida (no aparece en el vídeo): lava la batata y cuécela entera en agua hirviendo unos 30–45 minutos, según su tamaño, hasta que un tenedor entre con facilidad. El vídeo empieza con la batata ya cocida."
+      },
+      {
         "id": "paso-01",
-        "text": "Echa 1 batata cocida en una fuente."
+        "text": "Echa la batata ya cocida en una fuente."
       },
       {
         "id": "paso-02",
@@ -1593,7 +1597,8 @@
     "tips": [
       "El vídeo indica 1 batata cocida y muestra 2 huevos.",
       "La cantidad de queso azul y de los condimentos no se indica.",
-      "No se muestra duración ni temperatura de cocción; comprueba el cuajado al cocinar."
+      "El vídeo no explica cómo cocer la batata; se añade como orientación externa: entera, unos 30–45 min, hasta que esté tierna. El tiempo varía según tamaño.",
+      "No se muestra duración ni temperatura para cuajar la tortilla; comprueba el cuajado al cocinar."
     ],
     "tags": [
       "batata",
@@ -1643,7 +1648,7 @@
     "review": {
       "date": "2026-12-05",
       "status": "partial",
-      "note": "Ingredientes identificados en el vídeo; faltan cantidades de queso y condimentos y el tiempo de cocción."
+      "note": "Ingredientes identificados en el vídeo; faltan cantidades de queso y condimentos y el tiempo para cuajar la tortilla. La cocción previa se añade como orientación externa."
     },
     "origin": {
       "kind": "video",
