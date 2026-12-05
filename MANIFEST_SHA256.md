@@ -39,7 +39,7 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `data/recetas_video_lab_v3.json` | `75956d22506c0e35faa6365a8b95d1753aa037564fc179d0fdf6b250d48aa96f` | 42154 |
 | `data/recipes.json` | `1a8f0f854ca001d8c2ffb5a54497d595a5662f457eb24c37c2dfadacfdc2c875` | 51774 |
 | `docs/VALIDACION_V4.md` | `151bb16558c7c3074e63c432cdfc0bb6ac00a2f91987393187d537d352ac89e3` | 6518 |
-| `index.html` | `1a234ccfffdec92c54161fa50382fbd834a14cc8d089fdf9431b5e871d3ad8f7` | 46464 |
+| `index.html` | `26c7d87cf4615f6065374fb751c55210a90e23d64a3fc91f7c666b2b7146f977` | 46464 |
 | `js/app.js` | `c20f5add8b62fdfeaca4efd78d17e09cedef0bfc2a0a23b2591df10d5157b728` | 26342 |
 | `js/core.js` | `cf811272f29ffdb09797c7afb3ea6d4fcd14836a312764ea8d08e63570f1a441` | 2838 |
 | `js/offline.js` | `300630f819851a15bd2f57d80b93721fc1450ab31d32dc7f8bf725cfa5b2c895` | 6148 |
@@ -64,7 +64,7 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `scripts/migrate-content.cjs` | `3b03d296ee237dc2a86a9af6b9993b8ef09d7c1089581c2fac4fc5a38b1b73f6` | 1974 |
 | `scripts/prepare-upgrade-test.cjs` | `a66e5c3b53f64100b31cc651573e32a3fee5c18620243ebc0c1f0b19daeaac8b` | 778 |
 | `scripts/serve.cjs` | `67519b56116bab813f306f197c7fe119b708789d693467b01eabd1ff14815677` | 2437 |
-| `service-worker.js` | `8ec2bb7b3be40a8ac2e9d47024e2ccbd36736d547b0eeb296f9d664ca38cce3a` | 3683 |
+| `service-worker.js` | `8f71b29d1e4c22742aa4f89cfaf675b59a319969c1928a35aefbc6905431596f` | 3683 |
 | `templates/index.html` | `9b7878b740876c6fb39d1e3cba03415de61380afd25105f2c8500b69f0b069b5` | 7529 |
 | `templates/service-worker.js` | `c07c93f31795a24963a646170cf35fcd845e687d357c48e227db2f1e23b0210d` | 2512 |
 | `tests/content.test.cjs` | `f64425d902d4c27a1d9f318b3f73e734d285204ae55666877c4aa656a0e4954d` | 1000 |
