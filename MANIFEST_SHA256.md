@@ -36,10 +36,10 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `assets/videos/09_tortilla_batata.mp4` | `e67b23c111c9249df81ef74dec1652f4b29f4c26219cb3150239240fff2506f8` | 3330572 |
 | `css/app.css` | `fe99d01efb147804e910bdf4f3695040a1a7bad251c606cfd1c33f22028cc4f8` | 13090 |
 | `data/recetas_video_lab_v2.json` | `1aea09040878b8b6e8bd5d7abbccc70d6eb28bdf6c68773184947a8146569c76` | 12518 |
-| `data/recetas_video_lab_v3.json` | `5ea65edc510474b8faaa769c2d971919df17a7385134e1d982a66620d52348b5` | 41741 |
+| `data/recetas_video_lab_v3.json` | `c0c0c1faf23074774acd1c79bd2d7132f0017aad5ed1093d48ec61e653ca0040` | 41790 |
 | `data/recipes.json` | `0a5e9cbaed71be4d0c0c839f7ab0b942fdf5b811a41ebecf61497ac6a0bc2baa` | 51069 |
 | `docs/VALIDACION_V4.md` | `151bb16558c7c3074e63c432cdfc0bb6ac00a2f91987393187d537d352ac89e3` | 6518 |
-| `index.html` | `29584f3cf8110931ac862029ae9f192b0e08d197f37db750645b4b335da8dbf1` | 45996 |
+| `index.html` | `bca5643f31781f27428726cf8525ee391f821e63f6e63035dbfd444f763dc2cb` | 46045 |
 | `js/app.js` | `c20f5add8b62fdfeaca4efd78d17e09cedef0bfc2a0a23b2591df10d5157b728` | 26342 |
 | `js/core.js` | `cf811272f29ffdb09797c7afb3ea6d4fcd14836a312764ea8d08e63570f1a441` | 2838 |
 | `js/offline.js` | `300630f819851a15bd2f57d80b93721fc1450ab31d32dc7f8bf725cfa5b2c895` | 6148 |
@@ -64,7 +64,7 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `scripts/migrate-content.cjs` | `3b03d296ee237dc2a86a9af6b9993b8ef09d7c1089581c2fac4fc5a38b1b73f6` | 1974 |
 | `scripts/prepare-upgrade-test.cjs` | `a66e5c3b53f64100b31cc651573e32a3fee5c18620243ebc0c1f0b19daeaac8b` | 778 |
 | `scripts/serve.cjs` | `67519b56116bab813f306f197c7fe119b708789d693467b01eabd1ff14815677` | 2437 |
-| `service-worker.js` | `f833c185e5169b33c65a32b34600c07d4bd8c302c0197bf4c934d1204cd41808` | 3683 |
+| `service-worker.js` | `4c768691b7f443e3b72ae0ff25221934f57cc40eeeada3390166a8a07f2ac9a1` | 3732 |
 | `templates/index.html` | `9b7878b740876c6fb39d1e3cba03415de61380afd25105f2c8500b69f0b069b5` | 7529 |
 | `templates/service-worker.js` | `c07c93f31795a24963a646170cf35fcd845e687d357c48e227db2f1e23b0210d` | 2512 |
 | `tests/content.test.cjs` | `f64425d902d4c27a1d9f318b3f73e734d285204ae55666877c4aa656a0e4954d` | 1000 |
