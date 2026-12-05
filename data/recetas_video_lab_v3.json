@@ -123,8 +123,7 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 15192426,
-    "videoRevision": "ff310915e69c85fb"
+    "videoBytes": 15192426
   },
   {
     "id": "02",
@@ -251,8 +250,7 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 10341654,
-    "videoRevision": "a4ef78e0c4ce5ca4"
+    "videoBytes": 10341654
   },
   {
     "id": "03",
@@ -374,8 +372,7 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 3852481,
-    "videoRevision": "09001830406252f8"
+    "videoBytes": 3852481
   },
   {
     "id": "04",
@@ -473,8 +470,7 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 3944271,
-    "videoRevision": "5f9902eb5e7d1d26"
+    "videoBytes": 3944271
   },
   {
     "id": "05",
@@ -597,8 +593,7 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 2519513,
-    "videoRevision": "66b7ab0c2ca9d388"
+    "videoBytes": 2519513
   },
   {
     "id": "06",
@@ -730,8 +725,7 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 5065289,
-    "videoRevision": "1c279fff36e202c2"
+    "videoBytes": 5065289
   },
   {
     "id": "07",
@@ -994,7 +988,102 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 5106019,
-    "videoRevision": "c3c8437d8d3ea93c"
+    "videoBytes": 5106019
+  },
+  {
+    "id": "09",
+    "emoji": "🍠",
+    "title": "Tortilla de batata",
+    "short": "Tortilla de batata cocida con huevo, queso azul y especias. El vídeo no indica el tiempo ni la temperatura.",
+    "type": "Cena / sartén",
+    "need": "Quiero una tortilla salada",
+    "category": "Cenas proteicas rápidas",
+    "video": "assets/videos/09_tortilla_batata.mp4",
+    "thumb": "assets/thumbs/09_tortilla_batata.svg",
+    "confidence": "Media: el rótulo confirma 1 batata cocida; se ven 2 huevos y trozos de queso azul. También aparecen sal, pimentón de la Vera y pimienta recién molida. No se indican cantidades para el queso ni los condimentos, ni tiempo o temperatura de cocción.",
+    "ingredients": [
+      "1 batata cocida.",
+      "Trozos de queso azul (cantidad no indicada; identificación visual).",
+      "2 huevos.",
+      "Sal (cantidad no indicada).",
+      "Pimentón de la Vera (cantidad no indicada).",
+      "Pimienta recién molida (cantidad no indicada)."
+    ],
+    "steps": [
+      "Echa 1 batata cocida en una fuente.",
+      "Añade los trozos de queso azul que aparecen en la fuente; el vídeo no indica cantidad.",
+      "Machaca la batata y el queso.",
+      "Añade 2 huevos.",
+      "Añade sal y pimentón de la Vera.",
+      "Añade pimienta recién molida.",
+      "Mézclalo todo muy bien.",
+      "Lleva la mezcla a una sartén.",
+      "Cuaja la tortilla en la sartén y dale la vuelta. El vídeo no muestra un tiempo ni una temperatura."
+    ],
+    "seasoning": "Añade la sal y el pimentón de la Vera a la mezcla; incorpora después pimienta recién molida y mézclalo todo. El vídeo no especifica cantidades.",
+    "when_use": "Como cena o comida sencilla con batata y huevo.",
+    "when_not": "Si necesitas cantidades completas o un tiempo de cocción exacto, esos datos no aparecen en el vídeo.",
+    "tips": [
+      "El vídeo indica 1 batata cocida y muestra 2 huevos.",
+      "La cantidad de queso azul y de los condimentos no se indica.",
+      "No se muestra duración ni temperatura de cocción; comprueba el cuajado al cocinar."
+    ],
+    "tags": [
+      "batata",
+      "huevo",
+      "queso azul",
+      "tortilla",
+      "sartén",
+      "cena"
+    ],
+    "version": "v3.9",
+    "timers": [],
+    "difficulty": "Fácil",
+    "menu_fit": "Sí, si encaja con la semana",
+    "categoryId": "cenas",
+    "subcategory": "Proteicas rápidas",
+    "facets": [
+      "cena"
+    ],
+    "legacyIds": {
+      "ingredients": [
+        "ing-01",
+        "ing-02",
+        "ing-03",
+        "ing-04",
+        "ing-05",
+        "ing-06"
+      ],
+      "steps": [
+        "paso-01",
+        "paso-02",
+        "paso-03",
+        "paso-04",
+        "paso-05",
+        "paso-06",
+        "paso-07",
+        "paso-08",
+        "paso-09"
+      ]
+    },
+    "servings": null,
+    "activeMinutes": null,
+    "totalMinutes": null,
+    "equipment": [
+      "Fuente",
+      "Sartén"
+    ],
+    "review": {
+      "date": "2026-12-05",
+      "status": "partial",
+      "note": "Ingredientes identificados en el vídeo; faltan cantidades de queso y condimentos y el tiempo de cocción."
+    },
+    "origin": {
+      "kind": "video",
+      "note": "A partir del vídeo adjunto. El queso se identifica visualmente; el vídeo no declara su nombre ni cantidad."
+    },
+    "transcript": null,
+    "videoBytes": 3330572,
+    "videoRevision": "e67b23c111c9249d"
   }
 ]
