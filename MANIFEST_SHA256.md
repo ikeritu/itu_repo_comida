@@ -25,7 +25,6 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `assets/thumbs/06_preview.webp` | `fc92a0a373e50acd6b05692f82a2e38e41395a4bc4fbaf04bf24bba308765cda` | 37258 |
 | `assets/thumbs/08_ensalada_big_mac_pasta_pollo.svg` | `bd3076c1f008edb5345ac5758f9a449f5e4eda219dfba872e32a0e9d7b1e9d55` | 1335 |
 | `assets/thumbs/08_preview.webp` | `33eec510efa0309f5369a20d6c78a6da5df5cb7b132f77f2bc638107d960f741` | 35738 |
-| `assets/thumbs/09_tortilla_batata.svg` | `ee328f6b4981c20e0b25d1604bde4e3d270a639c00ba40ad4760059393af7d15` | 2025 |
 | `assets/videos/01_cremoso_chocolate_proteico.mp4` | `ff310915e69c85fba5d6ac9e4a08ac8eb572d48829910e5fb2d7bbb493228abe` | 15192426 |
 | `assets/videos/02_patatas_fritas_airfryer.mp4` | `a4ef78e0c4ce5ca4bf73be98db59362c9018f9002e0eb15dd5d448380f212d3b` | 10341654 |
 | `assets/videos/03_trenza_pan_ajo_queso.mp4` | `09001830406252f8bb72eee6c1a27ba19c22a3aae7360574a6aeaf10af2f3efb` | 3852481 |
@@ -33,14 +32,13 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `assets/videos/05_tartitas_infantiles_yogur_frambuesas.mp4` | `66b7ab0c2ca9d38857a863c1028684cc65cfba1a91cb8755176be48f92376fb2` | 2519513 |
 | `assets/videos/06_ensalada_patata.mp4` | `1c279fff36e202c21488ed246df592297ef3d162f847dc2341ea583c312cfc59` | 5065289 |
 | `assets/videos/08_ensalada_big_mac_pasta_pollo.mp4` | `c3c8437d8d3ea93cb94f640512b368b1bef6325697cbeca6b9676bae4b8d1ac2` | 5106019 |
-| `assets/videos/09_tortilla_batata.mp4` | `e67b23c111c9249df81ef74dec1652f4b29f4c26219cb3150239240fff2506f8` | 3330572 |
 | `css/app.css` | `fe99d01efb147804e910bdf4f3695040a1a7bad251c606cfd1c33f22028cc4f8` | 13090 |
 | `data/recetas_video_lab_v2.json` | `1aea09040878b8b6e8bd5d7abbccc70d6eb28bdf6c68773184947a8146569c76` | 12518 |
-| `data/recetas_video_lab_v3.json` | `11296439f06c5e5b199e864cc2b397133b5328d275139551827157a549203684` | 42441 |
-| `data/recipes.json` | `1a8f0f854ca001d8c2ffb5a54497d595a5662f457eb24c37c2dfadacfdc2c875` | 51774 |
+| `data/recetas_video_lab_v3.json` | `d21405825800f030841d6cdd8b26b0d92bcfa302140977bb106ab31961ee587a` | 38392 |
+| `data/recipes.json` | `2daf980904e68f130a7263db28a0b1b32f7958ce35c86c35940cd1806f83d3e4` | 46912 |
 | `docs/COMO_ANADIR_RECETA.md` | `84f61e0ab267c0564e2aa42dd20b4001eeab24211fc7752d774c822c54373c25` | 1900 |
 | `docs/VALIDACION_V4.md` | `151bb16558c7c3074e63c432cdfc0bb6ac00a2f91987393187d537d352ac89e3` | 6518 |
-| `index.html` | `bf5da87cffc2d63ce6a4170349d0eed038ccde9587430b6319ae2480aa6a0135` | 46709 |
+| `index.html` | `8eba6ee743806f982528922ed749907097e37e750204a0768f251d2c1c1ea8d0` | 42942 |
 | `js/app.js` | `c20f5add8b62fdfeaca4efd78d17e09cedef0bfc2a0a23b2591df10d5157b728` | 26342 |
 | `js/core.js` | `cf811272f29ffdb09797c7afb3ea6d4fcd14836a312764ea8d08e63570f1a441` | 2838 |
 | `js/offline.js` | `300630f819851a15bd2f57d80b93721fc1450ab31d32dc7f8bf725cfa5b2c895` | 6148 |
@@ -56,7 +54,6 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `recetas_md/06_ensalada_de_patata_con_pollo_manzana_verde_y_huevo.md` | `cd30f3d6996d49e0d8b0cc7607957c9c5943b5626600da66de9daf40c87dc224` | 2843 |
 | `recetas_md/07_minipizzas_de_garbanzos_cottage_jamon_y_queso.md` | `46e2e5f418d9d55f6f46fe6992cc1743ace1e8bc7ad5502e0eeca10178667ab0` | 3003 |
 | `recetas_md/08_ensalada_big_mac_de_pasta_y_pollo.md` | `4b2d76070e8275304247e614f866680399e9ced6352f5057c804521d5741a1aa` | 2780 |
-| `recetas_md/09_tortilla_de_batata.md` | `386ff30eabebc870e0107d35fa859951b8f97bfac4fe232761264646a046140d` | 2403 |
 | `run_local.bat` | `c18f7e56bb8057bf7c21e1db46d5fb0228f3ca8abac5d0affd34f9de7c09cd83` | 100 |
 | `run_local.ps1` | `ef67f0e4b396bca036446f9b2f650638d7284aac498df4d28fe74dd4c81ee8fb` | 141 |
 | `scripts/build.cjs` | `d1ac4409910ac33316075108bf6fe6fbe34665457538951e0f2d836dbcccbf66` | 7049 |
@@ -65,10 +62,10 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `scripts/migrate-content.cjs` | `3b03d296ee237dc2a86a9af6b9993b8ef09d7c1089581c2fac4fc5a38b1b73f6` | 1974 |
 | `scripts/prepare-upgrade-test.cjs` | `a66e5c3b53f64100b31cc651573e32a3fee5c18620243ebc0c1f0b19daeaac8b` | 778 |
 | `scripts/serve.cjs` | `67519b56116bab813f306f197c7fe119b708789d693467b01eabd1ff14815677` | 2437 |
-| `service-worker.js` | `5010bae238c66396bccb721cd5068b37bc87b4212654f285c37e8869f218039d` | 3732 |
+| `service-worker.js` | `6870a8e8693b5338783d97438f39ea32bf50d6f0dbb73391e2914b1f9ff6314b` | 3629 |
 | `templates/index.html` | `9b7878b740876c6fb39d1e3cba03415de61380afd25105f2c8500b69f0b069b5` | 7529 |
 | `templates/service-worker.js` | `c07c93f31795a24963a646170cf35fcd845e687d357c48e227db2f1e23b0210d` | 2512 |
 | `tests/content.test.cjs` | `787b5fffe7ef363da4e321488d36f3a53a4fa84a03d0416fae4e6e8be790e1a9` | 1039 |
-| `tests/core.test.cjs` | `b61504fa1b1a8431b360a6370d1ea162cfeb5f1be54258d9d50f1f0000a129c0` | 3918 |
+| `tests/core.test.cjs` | `3471cafc779c70dc6f618a942cb10073d25ae03fbe5fe03c6609f245a74d6951` | 3899 |
 | `tests/timers.test.cjs` | `c83ca789cd7a14f04f28fe007c1710a2056acdb9f38283721552572d9b37c94e` | 1983 |
 | `tests/worker.test.cjs` | `2a72699471296414134d6e6f024a37c91d25b73daaeb46390560516cf1cff486` | 3653 |
