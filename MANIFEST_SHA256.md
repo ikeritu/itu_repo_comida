@@ -7,6 +7,7 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `.gitattributes` | `1e2d8295621da256f2a4c8e2690d89e649de441fa7954418619bcd036f1e81e4` | 58 |
 | `.github/workflows/checks.yml` | `5875b30fad1f7678b16c0795301258f4e6d58ea78a53f5a053a6683f816b6fb3` | 418 |
 | `.gitignore` | `20979ae7039e2963dbcade15c7b6433dd174485c2cc81a987385aaa5e4ec1455` | 38 |
+| `README.md` | `fb4df42436e9882da1da803e85d8acc71439c48c5f190edcccf53d2ae193b643` | 4331 |
 | `assets/icons/icon-192.png` | `d019223063f589d98a4063ffd2c1d0fa7ae796111886366c3de6853acdd83373` | 5915 |
 | `assets/icons/icon-512.png` | `b6dfd67bc0b2f3e5d61805a0e6b122931978617e95ddb81b09913d7b86549245` | 15865 |
 | `assets/icons/maskable-512.png` | `b6dfd67bc0b2f3e5d61805a0e6b122931978617e95ddb81b09913d7b86549245` | 15865 |
@@ -46,7 +47,6 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `js/timers.js` | `8beb7d1eeb1d6fa82dbd4d6e2b31c80f1683196a1ec292a0661830ac7c0aa08d` | 2604 |
 | `manifest.webmanifest` | `f263b297fdd1867349489678d77120b7563efb09840ed26f4fd30da7b0df2620` | 619 |
 | `package.json` | `11fa9d9dcec5cfaf1dcdbde4e327f097a7dff46bc07d5fe0717bf57d8bb3fb30` | 261 |
-| `README.md` | `fb4df42436e9882da1da803e85d8acc71439c48c5f190edcccf53d2ae193b643` | 4331 |
 | `recetas_md/01_cremoso__natillas_de_chocolate_proteico.md` | `58cd17e5bc0ef7568aac7d751a837c47737fee9737ef2a5f4b464ff330c7aba7` | 2863 |
 | `recetas_md/02_patatas_fritas_en_airfryer_con_pre-coccion_en_microondas.md` | `ea9b625d5af832f114330dc84749964a995b0b00f7fc98c2184e08713a37eaf8` | 2625 |
 | `recetas_md/03_trenza_de_pan_de_ajo_y_queso.md` | `4440e729d2f382d25c469ad96a2bb6dd99058f1add70c412704d2adc677de83e` | 2691 |
