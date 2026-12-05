@@ -13,7 +13,7 @@ test("all audited recipes retain original ingredients, steps and editorial cavea
       { encoding: "utf8" },
     ),
   );
-  assert.equal(current.length, original.length);
+  assert(current.length >= original.length, "No se deben eliminar recetas auditadas.");
   for (const previous of original) {
     const recipe = current.find((r) => r.id === previous.id);
     assert(recipe);

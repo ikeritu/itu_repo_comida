@@ -14,6 +14,7 @@ test("explicit taxonomy remains independent from incidental description words", 
     "06": "comidas",
     "07": "cenas",
     "08": "comidas",
+    "09": "cenas",
   };
   for (const r of recipes) {
     assert.equal(r.categoryId, expected[r.id]);

@@ -68,7 +68,7 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `service-worker.js` | `5010bae238c66396bccb721cd5068b37bc87b4212654f285c37e8869f218039d` | 3732 |
 | `templates/index.html` | `9b7878b740876c6fb39d1e3cba03415de61380afd25105f2c8500b69f0b069b5` | 7529 |
 | `templates/service-worker.js` | `c07c93f31795a24963a646170cf35fcd845e687d357c48e227db2f1e23b0210d` | 2512 |
-| `tests/content.test.cjs` | `f64425d902d4c27a1d9f318b3f73e734d285204ae55666877c4aa656a0e4954d` | 1000 |
-| `tests/core.test.cjs` | `3471cafc779c70dc6f618a942cb10073d25ae03fbe5fe03c6609f245a74d6951` | 3899 |
+| `tests/content.test.cjs` | `787b5fffe7ef363da4e321488d36f3a53a4fa84a03d0416fae4e6e8be790e1a9` | 1039 |
+| `tests/core.test.cjs` | `b61504fa1b1a8431b360a6370d1ea162cfeb5f1be54258d9d50f1f0000a129c0` | 3918 |
 | `tests/timers.test.cjs` | `c83ca789cd7a14f04f28fe007c1710a2056acdb9f38283721552572d9b37c94e` | 1983 |
 | `tests/worker.test.cjs` | `2a72699471296414134d6e6f024a37c91d25b73daaeb46390560516cf1cff486` | 3653 |
