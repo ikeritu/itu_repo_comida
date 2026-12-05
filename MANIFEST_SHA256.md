@@ -7,6 +7,7 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `.gitattributes` | `1e2d8295621da256f2a4c8e2690d89e649de441fa7954418619bcd036f1e81e4` | 58 |
 | `.github/workflows/checks.yml` | `5875b30fad1f7678b16c0795301258f4e6d58ea78a53f5a053a6683f816b6fb3` | 418 |
 | `.gitignore` | `20979ae7039e2963dbcade15c7b6433dd174485c2cc81a987385aaa5e4ec1455` | 38 |
+| `README.md` | `fb4df42436e9882da1da803e85d8acc71439c48c5f190edcccf53d2ae193b643` | 4331 |
 | `assets/icons/icon-192.png` | `d019223063f589d98a4063ffd2c1d0fa7ae796111886366c3de6853acdd83373` | 5915 |
 | `assets/icons/icon-512.png` | `b6dfd67bc0b2f3e5d61805a0e6b122931978617e95ddb81b09913d7b86549245` | 15865 |
 | `assets/icons/maskable-512.png` | `b6dfd67bc0b2f3e5d61805a0e6b122931978617e95ddb81b09913d7b86549245` | 15865 |
@@ -35,10 +36,10 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `assets/videos/09_tortilla_batata.mp4` | `e67b23c111c9249df81ef74dec1652f4b29f4c26219cb3150239240fff2506f8` | 3330572 |
 | `css/app.css` | `fe99d01efb147804e910bdf4f3695040a1a7bad251c606cfd1c33f22028cc4f8` | 13090 |
 | `data/recetas_video_lab_v2.json` | `1aea09040878b8b6e8bd5d7abbccc70d6eb28bdf6c68773184947a8146569c76` | 12518 |
-| `data/recetas_video_lab_v3.json` | `d747f6ceebc52c96961c501859167ab89bf9d761e47814b4ee2560c53a768f2c` | 41503 |
+| `data/recetas_video_lab_v3.json` | `5ea65edc510474b8faaa769c2d971919df17a7385134e1d982a66620d52348b5` | 41741 |
 | `data/recipes.json` | `0a5e9cbaed71be4d0c0c839f7ab0b942fdf5b811a41ebecf61497ac6a0bc2baa` | 51069 |
 | `docs/VALIDACION_V4.md` | `151bb16558c7c3074e63c432cdfc0bb6ac00a2f91987393187d537d352ac89e3` | 6518 |
-| `index.html` | `86e5d3c5097317622d6b13c2b52f11c2539655bf043990931721093169805133` | 45800 |
+| `index.html` | `29584f3cf8110931ac862029ae9f192b0e08d197f37db750645b4b335da8dbf1` | 45996 |
 | `js/app.js` | `c20f5add8b62fdfeaca4efd78d17e09cedef0bfc2a0a23b2591df10d5157b728` | 26342 |
 | `js/core.js` | `cf811272f29ffdb09797c7afb3ea6d4fcd14836a312764ea8d08e63570f1a441` | 2838 |
 | `js/offline.js` | `300630f819851a15bd2f57d80b93721fc1450ab31d32dc7f8bf725cfa5b2c895` | 6148 |
@@ -46,7 +47,6 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `js/timers.js` | `8beb7d1eeb1d6fa82dbd4d6e2b31c80f1683196a1ec292a0661830ac7c0aa08d` | 2604 |
 | `manifest.webmanifest` | `f263b297fdd1867349489678d77120b7563efb09840ed26f4fd30da7b0df2620` | 619 |
 | `package.json` | `11fa9d9dcec5cfaf1dcdbde4e327f097a7dff46bc07d5fe0717bf57d8bb3fb30` | 261 |
-| `README.md` | `fb4df42436e9882da1da803e85d8acc71439c48c5f190edcccf53d2ae193b643` | 4331 |
 | `recetas_md/01_cremoso__natillas_de_chocolate_proteico.md` | `58cd17e5bc0ef7568aac7d751a837c47737fee9737ef2a5f4b464ff330c7aba7` | 2863 |
 | `recetas_md/02_patatas_fritas_en_airfryer_con_pre-coccion_en_microondas.md` | `ea9b625d5af832f114330dc84749964a995b0b00f7fc98c2184e08713a37eaf8` | 2625 |
 | `recetas_md/03_trenza_de_pan_de_ajo_y_queso.md` | `4440e729d2f382d25c469ad96a2bb6dd99058f1add70c412704d2adc677de83e` | 2691 |
@@ -64,7 +64,7 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `scripts/migrate-content.cjs` | `3b03d296ee237dc2a86a9af6b9993b8ef09d7c1089581c2fac4fc5a38b1b73f6` | 1974 |
 | `scripts/prepare-upgrade-test.cjs` | `a66e5c3b53f64100b31cc651573e32a3fee5c18620243ebc0c1f0b19daeaac8b` | 778 |
 | `scripts/serve.cjs` | `67519b56116bab813f306f197c7fe119b708789d693467b01eabd1ff14815677` | 2437 |
-| `service-worker.js` | `828e41578c1fdfc358fab921306d05abe9580a07dd2933a7d49963506ebb2abf` | 3683 |
+| `service-worker.js` | `f833c185e5169b33c65a32b34600c07d4bd8c302c0197bf4c934d1204cd41808` | 3683 |
 | `templates/index.html` | `9b7878b740876c6fb39d1e3cba03415de61380afd25105f2c8500b69f0b069b5` | 7529 |
 | `templates/service-worker.js` | `c07c93f31795a24963a646170cf35fcd845e687d357c48e227db2f1e23b0210d` | 2512 |
 | `tests/content.test.cjs` | `f64425d902d4c27a1d9f318b3f73e734d285204ae55666877c4aa656a0e4954d` | 1000 |

@@ -123,7 +123,8 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 15192426
+    "videoBytes": 15192426,
+    "videoRevision": "undefined"
   },
   {
     "id": "02",
@@ -250,7 +251,8 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 10341654
+    "videoBytes": 10341654,
+    "videoRevision": "undefined"
   },
   {
     "id": "03",
@@ -372,7 +374,8 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 3852481
+    "videoBytes": 3852481,
+    "videoRevision": "undefined"
   },
   {
     "id": "04",
@@ -470,7 +473,8 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 3944271
+    "videoBytes": 3944271,
+    "videoRevision": "undefined"
   },
   {
     "id": "05",
@@ -593,7 +597,8 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 2519513
+    "videoBytes": 2519513,
+    "videoRevision": "undefined"
   },
   {
     "id": "06",
@@ -725,7 +730,8 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 5065289
+    "videoBytes": 5065289,
+    "videoRevision": "undefined"
   },
   {
     "id": "07",
@@ -988,7 +994,8 @@
       "note": "Receta documentada a partir de un vídeo; algunas cantidades son orientativas."
     },
     "transcript": null,
-    "videoBytes": 5106019
+    "videoBytes": 5106019,
+    "videoRevision": "undefined"
   },
   {
     "id": "09",
