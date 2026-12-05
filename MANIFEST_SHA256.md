@@ -25,7 +25,7 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `assets/thumbs/06_preview.webp` | `fc92a0a373e50acd6b05692f82a2e38e41395a4bc4fbaf04bf24bba308765cda` | 37258 |
 | `assets/thumbs/08_ensalada_big_mac_pasta_pollo.svg` | `bd3076c1f008edb5345ac5758f9a449f5e4eda219dfba872e32a0e9d7b1e9d55` | 1335 |
 | `assets/thumbs/08_preview.webp` | `33eec510efa0309f5369a20d6c78a6da5df5cb7b132f77f2bc638107d960f741` | 35738 |
-| `assets/thumbs/09_tortilla_batata.svg` | `77cd67da62b8dfe2785de84a3ebac6fbd4628ee3ef3c0f59d84a380acd784417` | 2025 |
+| `assets/thumbs/09_tortilla_batata.svg` | `ee328f6b4981c20e0b25d1604bde4e3d270a639c00ba40ad4760059393af7d15` | 2025 |
 | `assets/videos/01_cremoso_chocolate_proteico.mp4` | `ff310915e69c85fba5d6ac9e4a08ac8eb572d48829910e5fb2d7bbb493228abe` | 15192426 |
 | `assets/videos/02_patatas_fritas_airfryer.mp4` | `a4ef78e0c4ce5ca4bf73be98db59362c9018f9002e0eb15dd5d448380f212d3b` | 10341654 |
 | `assets/videos/03_trenza_pan_ajo_queso.mp4` | `09001830406252f8bb72eee6c1a27ba19c22a3aae7360574a6aeaf10af2f3efb` | 3852481 |
@@ -59,7 +59,7 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `recetas_md/09_tortilla_de_batata.md` | `386ff30eabebc870e0107d35fa859951b8f97bfac4fe232761264646a046140d` | 2403 |
 | `run_local.bat` | `c18f7e56bb8057bf7c21e1db46d5fb0228f3ca8abac5d0affd34f9de7c09cd83` | 100 |
 | `run_local.ps1` | `ef67f0e4b396bca036446f9b2f650638d7284aac498df4d28fe74dd4c81ee8fb` | 141 |
-| `scripts/build.cjs` | `eb2bfbf6178afa71585e78a088693a261f9283df88050b64ea447f1f32b8f47e` | 6664 |
+| `scripts/build.cjs` | `d1ac4409910ac33316075108bf6fe6fbe34665457538951e0f2d836dbcccbf66` | 7049 |
 | `scripts/make-icons.py` | `74a9e23ff33a45cd83fcf2910c1cd1f9dd8c2f70894707da0b24f60e2fd202bd` | 775 |
 | `scripts/make-thumbs.cjs` | `8175a389efea553db8a6298312efda7edd27fcc0e5dc84de26b52e524efb5529` | 1245 |
 | `scripts/migrate-content.cjs` | `3b03d296ee237dc2a86a9af6b9993b8ef09d7c1089581c2fac4fc5a38b1b73f6` | 1974 |
