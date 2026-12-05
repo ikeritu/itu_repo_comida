@@ -159,6 +159,7 @@ for (const r of recipes) {
     `<!-- Generado desde data/recipes.json. -->\n# ${r.emoji} ${r.title}\n\n${r.short}\n\nCategoría: ${core.categories.find((c) => c.id === r.categoryId).label} · ${r.subcategory}\n\n## Ingredientes\n\n${r.ingredients.map((x) => "- " + x.text).join("\n")}\n\n## Preparación\n\n${r.steps.map((x, i) => `${i + 1}. ${x.text}`).join("\n")}\n\n## Sazonadores\n\n${r.seasoning}\n\n## Temporizadores\n\n${r.timers.map((t) => `- ${t.label}: ${t.minutes} min. ${t.note}`).join("\n")}\n\n## Consejos\n\n${r.tips.map((t) => "- " + t).join("\n")}\n\n## Origen y límites\n\n${r.confidence}\n\n## Cuándo usarla\n\n${r.when_use}\n\n## Cuándo no usarla\n\n${r.when_not}\n\n${r.video ? "Vídeo: ../" + r.video : "Vídeo local no disponible."}\n`,
   );
 }
+console.log(`Datos válidos: ${recipes.length} recetas. Build ${build}.`);
 const checking = process.argv.includes("--check");
 for (const [file, content] of output) {
   if (checking)
