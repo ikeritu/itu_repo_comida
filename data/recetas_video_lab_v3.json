@@ -996,5 +996,92 @@
     "transcript": null,
     "videoBytes": 5106019,
     "videoRevision": "c3c8437d8d3ea93c"
+  },
+  {
+    "id": "09",
+    "emoji": "🍟",
+    "title": "Patatas crujientes con pulled pork, queso y barbacoa",
+    "short": "Patatas con bacon, pulled pork, queso fundido y salsa barbacoa, terminadas en freidora de aire.",
+    "type": "Cena / para compartir",
+    "need": "Quiero una cena contundente para compartir",
+    "category": "Cenas",
+    "video": null,
+    "thumb": "assets/thumbs/09_patatas_pulled_pork.svg",
+    "confidence": "Media: los ingredientes y el montaje se reconocen visualmente; el vídeo no permite confirmar cantidades, ni duración o temperatura de la freidora.",
+    "ingredients": [
+      "Patatas fritas (cantidad no indicada). En el vídeo ya aparecen cocinadas.",
+      "Bacon en trozos (cantidad no indicada). En el vídeo ya aparece cocinado.",
+      "Pulled pork (cantidad no indicada).",
+      "Salsa barbacoa (cantidad no indicada).",
+      "Queso para fundir o rallado (tipo y cantidad no indicados)."
+    ],
+    "steps": [
+      "Coloca en una fuente o cesta apta para freidora de aire las patatas fritas y el bacon ya cocinados, como aparecen en el vídeo.",
+      "Añade salsa barbacoa por encima.",
+      "Reparte el pulled pork sobre las patatas.",
+      "Cubre con queso para fundir.",
+      "Vuelve a meterlo en la freidora de aire hasta que el queso se funda y se dore. El vídeo no indica tiempo ni temperatura."
+    ],
+    "seasoning": "La salsa barbacoa se añade sobre las patatas antes de repartir el pulled pork y el queso. No se muestran otros condimentos.",
+    "when_use": "Como cena contundente o plato para compartir recién hecho, mientras el queso sigue fundido.",
+    "when_not": "Evítala si buscas una cena ligera o si no puedes confirmar que el pulled pork y el bacon se han conservado correctamente.",
+    "tips": [
+      "El vídeo no indica las cantidades de los ingredientes.",
+      "No se especifican duración ni temperatura para fundir y dorar el queso; vigila el punto durante el calentamiento."
+    ],
+    "tags": [
+      "patatas",
+      "pulled pork",
+      "bacon",
+      "queso",
+      "barbacoa",
+      "freidora de aire",
+      "cena",
+      "para compartir"
+    ],
+    "version": "v4",
+    "timers": [],
+    "difficulty": "Fácil",
+    "menu_fit": "Sí, como cena puntual o plato para compartir",
+    "categoryId": "cenas",
+    "subcategory": "Cenas contundentes",
+    "facets": [
+      "cena",
+      "compartir"
+    ],
+    "legacyIds": {
+      "ingredients": [
+        "ing-01",
+        "ing-02",
+        "ing-03",
+        "ing-04",
+        "ing-05"
+      ],
+      "steps": [
+        "paso-01",
+        "paso-02",
+        "paso-03",
+        "paso-04",
+        "paso-05"
+      ]
+    },
+    "servings": null,
+    "activeMinutes": null,
+    "totalMinutes": null,
+    "equipment": [
+      "Freidora de aire",
+      "Fuente o cesta apta para freidora de aire"
+    ],
+    "review": {
+      "date": "2026-12-06",
+      "status": "partial",
+      "note": "Ingredientes identificados visualmente; cantidades, temperatura y duración no indicadas."
+    },
+    "origin": {
+      "kind": "video",
+      "note": "Transcripción visual del vídeo adjunto. La receta comienza con patatas y bacon ya cocinados; se muestran la salsa barbacoa, el pulled pork y el queso fundido."
+    },
+    "transcript": null,
+    "videoBytes": 0
   }
 ]
