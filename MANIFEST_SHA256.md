@@ -7,7 +7,6 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `.gitattributes` | `1e2d8295621da256f2a4c8e2690d89e649de441fa7954418619bcd036f1e81e4` | 58 |
 | `.github/workflows/checks.yml` | `5875b30fad1f7678b16c0795301258f4e6d58ea78a53f5a053a6683f816b6fb3` | 418 |
 | `.gitignore` | `20979ae7039e2963dbcade15c7b6433dd174485c2cc81a987385aaa5e4ec1455` | 38 |
-| `README.md` | `fb4df42436e9882da1da803e85d8acc71439c48c5f190edcccf53d2ae193b643` | 4331 |
 | `assets/icons/icon-192.png` | `d019223063f589d98a4063ffd2c1d0fa7ae796111886366c3de6853acdd83373` | 5915 |
 | `assets/icons/icon-512.png` | `b6dfd67bc0b2f3e5d61805a0e6b122931978617e95ddb81b09913d7b86549245` | 15865 |
 | `assets/icons/maskable-512.png` | `b6dfd67bc0b2f3e5d61805a0e6b122931978617e95ddb81b09913d7b86549245` | 15865 |
@@ -25,6 +24,7 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `assets/thumbs/06_preview.webp` | `fc92a0a373e50acd6b05692f82a2e38e41395a4bc4fbaf04bf24bba308765cda` | 37258 |
 | `assets/thumbs/08_ensalada_big_mac_pasta_pollo.svg` | `bd3076c1f008edb5345ac5758f9a449f5e4eda219dfba872e32a0e9d7b1e9d55` | 1335 |
 | `assets/thumbs/08_preview.webp` | `33eec510efa0309f5369a20d6c78a6da5df5cb7b132f77f2bc638107d960f741` | 35738 |
+| `assets/thumbs/09_patatas_pulled_pork.svg` | `2390e969edf889ca6397f29338358b559fa373b3c986862b6939f109732342ea` | 2787 |
 | `assets/videos/01_cremoso_chocolate_proteico.mp4` | `ff310915e69c85fba5d6ac9e4a08ac8eb572d48829910e5fb2d7bbb493228abe` | 15192426 |
 | `assets/videos/02_patatas_fritas_airfryer.mp4` | `a4ef78e0c4ce5ca4bf73be98db59362c9018f9002e0eb15dd5d448380f212d3b` | 10341654 |
 | `assets/videos/03_trenza_pan_ajo_queso.mp4` | `09001830406252f8bb72eee6c1a27ba19c22a3aae7360574a6aeaf10af2f3efb` | 3852481 |
@@ -34,11 +34,11 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `assets/videos/08_ensalada_big_mac_pasta_pollo.mp4` | `c3c8437d8d3ea93cb94f640512b368b1bef6325697cbeca6b9676bae4b8d1ac2` | 5106019 |
 | `css/app.css` | `fe99d01efb147804e910bdf4f3695040a1a7bad251c606cfd1c33f22028cc4f8` | 13090 |
 | `data/recetas_video_lab_v2.json` | `1aea09040878b8b6e8bd5d7abbccc70d6eb28bdf6c68773184947a8146569c76` | 12518 |
-| `data/recetas_video_lab_v3.json` | `d21405825800f030841d6cdd8b26b0d92bcfa302140977bb106ab31961ee587a` | 38392 |
-| `data/recipes.json` | `2daf980904e68f130a7263db28a0b1b32f7958ce35c86c35940cd1806f83d3e4` | 46912 |
+| `data/recetas_video_lab_v3.json` | `bdce3f74aa442b5d4e3507ae37126eba23161cb866cf6cb90e3bb2cb3b94bc10` | 41689 |
+| `data/recipes.json` | `229dba337a3d4b9438c4135fb14c238ac75eab88bb5b29a0c6a3a5fe4811bd02` | 50714 |
 | `docs/COMO_ANADIR_RECETA.md` | `84f61e0ab267c0564e2aa42dd20b4001eeab24211fc7752d774c822c54373c25` | 1900 |
 | `docs/VALIDACION_V4.md` | `151bb16558c7c3074e63c432cdfc0bb6ac00a2f91987393187d537d352ac89e3` | 6518 |
-| `index.html` | `8eba6ee743806f982528922ed749907097e37e750204a0768f251d2c1c1ea8d0` | 42942 |
+| `index.html` | `63505c201e25176e456177a48d435a818db159e841bec89fcaa8034e4c0dcdcb` | 45897 |
 | `js/app.js` | `c20f5add8b62fdfeaca4efd78d17e09cedef0bfc2a0a23b2591df10d5157b728` | 26342 |
 | `js/core.js` | `cf811272f29ffdb09797c7afb3ea6d4fcd14836a312764ea8d08e63570f1a441` | 2838 |
 | `js/offline.js` | `300630f819851a15bd2f57d80b93721fc1450ab31d32dc7f8bf725cfa5b2c895` | 6148 |
@@ -46,6 +46,7 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `js/timers.js` | `8beb7d1eeb1d6fa82dbd4d6e2b31c80f1683196a1ec292a0661830ac7c0aa08d` | 2604 |
 | `manifest.webmanifest` | `f263b297fdd1867349489678d77120b7563efb09840ed26f4fd30da7b0df2620` | 619 |
 | `package.json` | `11fa9d9dcec5cfaf1dcdbde4e327f097a7dff46bc07d5fe0717bf57d8bb3fb30` | 261 |
+| `README.md` | `fb4df42436e9882da1da803e85d8acc71439c48c5f190edcccf53d2ae193b643` | 4331 |
 | `recetas_md/01_cremoso__natillas_de_chocolate_proteico.md` | `58cd17e5bc0ef7568aac7d751a837c47737fee9737ef2a5f4b464ff330c7aba7` | 2863 |
 | `recetas_md/02_patatas_fritas_en_airfryer_con_pre-coccion_en_microondas.md` | `ea9b625d5af832f114330dc84749964a995b0b00f7fc98c2184e08713a37eaf8` | 2625 |
 | `recetas_md/03_trenza_de_pan_de_ajo_y_queso.md` | `4440e729d2f382d25c469ad96a2bb6dd99058f1add70c412704d2adc677de83e` | 2691 |
@@ -54,6 +55,7 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `recetas_md/06_ensalada_de_patata_con_pollo_manzana_verde_y_huevo.md` | `cd30f3d6996d49e0d8b0cc7607957c9c5943b5626600da66de9daf40c87dc224` | 2843 |
 | `recetas_md/07_minipizzas_de_garbanzos_cottage_jamon_y_queso.md` | `46e2e5f418d9d55f6f46fe6992cc1743ace1e8bc7ad5502e0eeca10178667ab0` | 3003 |
 | `recetas_md/08_ensalada_big_mac_de_pasta_y_pollo.md` | `4b2d76070e8275304247e614f866680399e9ced6352f5057c804521d5741a1aa` | 2780 |
+| `recetas_md/09_patatas_crujientes_con_pulled_pork_queso_y_barbacoa.md` | `cc30ccc4d67322b2134a14b8f4c7f3a0c76b31ebf84e7d56d3479db5c1442b0f` | 1753 |
 | `run_local.bat` | `c18f7e56bb8057bf7c21e1db46d5fb0228f3ca8abac5d0affd34f9de7c09cd83` | 100 |
 | `run_local.ps1` | `ef67f0e4b396bca036446f9b2f650638d7284aac498df4d28fe74dd4c81ee8fb` | 141 |
 | `scripts/build.cjs` | `d1ac4409910ac33316075108bf6fe6fbe34665457538951e0f2d836dbcccbf66` | 7049 |
@@ -62,7 +64,7 @@ Huellas del contenido normalizado a LF para archivos de texto.
 | `scripts/migrate-content.cjs` | `3b03d296ee237dc2a86a9af6b9993b8ef09d7c1089581c2fac4fc5a38b1b73f6` | 1974 |
 | `scripts/prepare-upgrade-test.cjs` | `a66e5c3b53f64100b31cc651573e32a3fee5c18620243ebc0c1f0b19daeaac8b` | 778 |
 | `scripts/serve.cjs` | `67519b56116bab813f306f197c7fe119b708789d693467b01eabd1ff14815677` | 2437 |
-| `service-worker.js` | `6870a8e8693b5338783d97438f39ea32bf50d6f0dbb73391e2914b1f9ff6314b` | 3629 |
+| `service-worker.js` | `e35ab635ec16d67dfbc9cc1f2db9726f515e31160600b0bfc2b22744a26d094c` | 3674 |
 | `templates/index.html` | `9b7878b740876c6fb39d1e3cba03415de61380afd25105f2c8500b69f0b069b5` | 7529 |
 | `templates/service-worker.js` | `c07c93f31795a24963a646170cf35fcd845e687d357c48e227db2f1e23b0210d` | 2512 |
 | `tests/content.test.cjs` | `787b5fffe7ef363da4e321488d36f3a53a4fa84a03d0416fae4e6e8be790e1a9` | 1039 |
