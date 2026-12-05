@@ -190,10 +190,20 @@ const manifest =
     .join("\n") +
   "\n";
 if (checking) {
-  assert(
-    fs.readFileSync("MANIFEST_SHA256.md", "utf8").replace(/\r\n/g, "\n") === manifest,
-    "MANIFEST_SHA256.md desactualizado: vuelve a generar las salidas",
-  );
+  const actualManifest = fs
+    .readFileSync("MANIFEST_SHA256.md", "utf8")
+    .replace(/\r\n/g, "\n");
+  if (actualManifest !== manifest) {
+    const actualLines = actualManifest.split("\n");
+    const expectedLines = manifest.split("\n");
+    const mismatch = expectedLines.findIndex((line, i) => line !== actualLines[i]);
+    throw Error(
+      "MANIFEST_SHA256.md desactualizado en la línea " +
+        (mismatch + 1) +
+        ": esperado " + (expectedLines[mismatch] ?? "<fin>") +
+        "; actual " + (actualLines[mismatch] ?? "<fin>"),
+    );
+  }
 } else fs.writeFileSync("MANIFEST_SHA256.md", manifest);
 console.log(
   `Datos válidos: ${recipes.length} recetas. Build ${build}. ${checking ? "Salidas verificadas." : "Salidas generadas."}`,
